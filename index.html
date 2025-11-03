@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vivek Kumar - Portfolio</title>
+    
+    <link rel="icon" type="image/png" href="favicon.png">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Poppins:wght@600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container">
+            <a href="#home" class="nav-logo">Vivek Kumar</a>
+            
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            
+            <ul class="nav-menu">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="header" id="home">
+        <div class="container hero-section">
+            <div class="hero-text">
+                <h1><span id="typing-animation"></span></h1>
+                <p>Computer Science Student & Full-Stack Developer</p>
+                <a href="#projects" class="btn">View My Projects</a>
+            </div>
+            <div class="hero-image">
+                <img src="photo.jpg" alt="Vivek Kumar">
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="about" class="section">
+            <div class="container">
+                <h2>About Me</h2>
+                <p class="bio">
+                    I’m a Computer Science Engineering student at VNIT Nagpur, passionate about full-stack web development, 
+                    cybersecurity, and building scalable tech products that solve real-world problems.
+                </p>
+            </div>
+        </section>
+
+        <section id="projects" class="section bg-light">
+            <div class="container">
+                <h2>Personal Projects</h2>
+                <div class="project-grid">
+                    
+                    <div class="project-card">
+                        <h3>CollabKart</h3>
+                        <p>A full-stack platform connecting engineering students with startup projects for collaboration. Includes authentication, project management, and admin controls.</p>
+                        <div class="project-buttons">
+                            <a href="https://github.com/Real-vivek09/CollabKart" target="_blank" class="btn-secondary">Source Code</a>
+                            <a href="#" target="_blank" class="btn-secondary disabled-link">Live Demo</a>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card">
+                        <h3>Code-Editor</h3>
+                        <p>A simple code editor built using HTML, CSS, and JavaScript, allowing users to write and preview code in real-time. (Description based on repo)</p>
+                        <div class="project-buttons">
+                            <a href="https://github.com/Real-vivek09/Code-Editor" target="_blank" class="btn-secondary">Source Code</a>
+                            <a href="#" target="_blank" class="btn-secondary disabled-link">Live Demo</a>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card">
+                        <h3>Feedzo (Startup Project)</h3>
+                        <p>A local food delivery startup built using Next.js and Firebase with real-time menu updates, authentication, and admin dashboard for vendor management.</p>
+                        <a href="http://feedzo.in" target="_blank" class="btn">View Live Site</a>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="section">
+            <div class="container">
+                <h2>Skills</h2>
+                <div class="skills-grid">
+                    <div class="skill-item">C++</div>
+                    <div class="skill-item">JavaScript (React, Node.js, Express)</div>
+                    <div class="skill-item">MySQL & MongoDB</div>
+                    <div class="skill-item">HTML/CSS/Tailwind</div>
+                    <div class="skill-item">Firebase & Cloud Deployment</div>
+                    <div class="skill-item">Git/GitHub</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="education" class="section bg-light">
+            <div class="container education-grid">
+                <div class="education-card">
+                    <h3>Education</h3>
+                    <p><strong>B.Tech, Computer Science and Engineering</strong></p>
+                    <p>Visvesvaraya National Institute of Technology (VNIT), Nagpur</p>
+                    <p><em>Graduating: 2027</em></p>
+                </div>
+                
+                <div class="education-card">
+                    <h3>Awards & Recognition</h3>
+                    <ul>
+                        <li>Managed “CEO & NEO” events under E-Cell VNIT.</li>
+                        <li>Sponsorship Executive at Aarohi (Cultural Fest, VNIT).</li>
+                        <li>Built and led multiple student-based tech initiatives including Feedzo and CollabKart.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <h3>Let's build something great.</h3>
+                <p>
+                    I'm open to discussing new projects, internship opportunities, or freelance work.
+                    Feel free to reach out.
+                </p>
+                <div class="footer-socials">
+                    <a href="https://github.com/Real-vivek09" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="#" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="mailto:tumhara.email@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Vivek Kumar. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+
+    <script>
+        var typed = new Typed('#typing-animation', {
+            strings: [
+                "Hi, I'm Vivek Kumar", 
+                "I'm a Full-Stack Developer", 
+                "I build web applications"
+            ],
+            typeSpeed: 50,
+            backSpeed: 30,
+            loop: true,
+            backDelay: 1500
+        });
+    </script>
+
+    <script src="script.js"></script>
+</body>
+</html>
